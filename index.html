@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hoony's Kimchi - Authentic, fresh, and handmade kimchi delivered to your door in the Greater Toronto Area. Taste the tradition in our Cabbage, Radish, and Cucumber Kimchi.">
+    <meta name="keywords" content="Kimchi, Korean Food, Toronto, Authentic Kimchi, Fresh Kimchi, Delivery, Cabbage Kimchi, Radish Kimchi, Cucumber Kimchi, GTA Food">
+    <meta name="author" content="Hoony's Kimchi">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Hoony's Kimchi - Authentic & Fresh">
+    <meta property="og:description" content="Authentic, fresh, and handmade kimchi delivered to your door in the Greater Toronto Area.">
+    <meta property="og:image" content="img/hero.jpg">
+    <meta property="og:url" content="https://hoonyskimchi.com"> <!-- Replace with actual URL if available -->
+    <meta property="og:type" content="website">
+
+    <title>Hoony's Kimchi - Authentic & Fresh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpg" href="img/cabbage-kimchi.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bebas+Neue&family=Dancing+Script:wght@700&family=Lobster&family=Pacifico&family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo-area">
+                 <!-- Optional: Add a text logo or image logo here -->
+                 <span class="logo-text">Hoony's</span>
+            </div>
+            
+            <div class="theme-switcher">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+            </div>
+            
+            <button class="mobile-menu-btn" aria-label="Open Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="#order">Order</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#review">Our Journey</a></li>
+                    <li><a href="#delivery">Delivery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="hero-text">
+            <h1>Hoony's Kimchi</h1>
+            <p>Authentic Taste, Delivered Fresh to You</p>
+        </div>
+        <div class="scroll-down-arrow">
+            <span>&darr;</span>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>Crafted with Tradition, Made with Love</h2>
+            <p>
+                Welcome to Hoony's Kimchi, where we believe in quality you can taste. Our kimchi is made using traditional recipes passed down through generations, ensuring an authentic, rich, and delicious flavor in every bite. We use only the freshest local ingredients to bring you a product that's not only tasty but also wholesome and healthy. Trust in our commitment to quality and taste the difference.
+            </p>
+        </div>
+    </section>
+
+    <section id="order">
+        <div class="container">
+            <h2>How to Order</h2>
+            <div class="order-options">
+                <div class="order-box">
+                    <h3>Option 1: Direct Message</h3>
+                    <p>Prefer a personal touch? Send us a message on your favorite platform and we'll be happy to take your order and answer any questions.</p>
+                    <a href="https://www.facebook.com/soohoonlee00/" target="_blank" class="btn">Message on Facebook</a>
+                    <a href="https://www.instagram.com/hoonys2025/" target="_blank" class="btn">Message on Instagram</a>
+                </div>
+                <div class="order-box">
+                    <h3>Option 2: Online Order Form</h3>
+                    <p>Ready to order now? Use our secure form. You'll receive an <strong>instant email confirmation</strong> with payment instructions!</p>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScnJ-TXKa1NKRpOaajU7PsrKaC-3KFx11AzOCOgbJn-lEwSTQ/viewform?usp=publish-editor" target="_blank" class="btn btn-primary">Order Online Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-grid">
+                <a href="cabbage-kimchi.html" class="menu-item-link">
+                    <div class="menu-item">
+                        <img src="img/cabbage-kimchi.jpg" alt="A container of freshly made Cabbage Kimchi (배추김치)">
+                        <h3>Cabbage Kimchi / 배추김치</h3>
+                        <p class="emoji-desc">The classic. Crisp napa cabbage fermented in our signature spicy, garlicky blend. 🥬 🌶️</p>
+                        <ul class="pricing">
+                            <li><strong>500g</strong> (Small Container): <strong>$10</strong></li>
+                            <li><strong>1000g</strong> (Big Container): <strong>$20</strong></li>
+                            <li><strong>2000g</strong> (2 Big Containers): <strong>$35</strong></li>
+                        </ul>
+                    </div>
+                </a>
+                <a href="radish-kimchi.html" class="menu-item-link">
+                    <div class="menu-item">
+                        <img src="img/radish-kimchi.jpg" alt="A container of freshly made Radish Kimchi (무채김치)">
+                        <h3>Radish Kimchi / 무채김치</h3>
+                        <p class="emoji-desc">Crunchy, sweet, and zesty. Perfect for pairing with soups and stews. ⬜ 🍯</p>
+                        <ul class="pricing">
+                            <li><strong>500g</strong> (Small Container): <strong>$10</strong></li>
+                            <li><strong>1000g</strong> (Big Container): <strong>$20</strong></li>
+                            <li><strong>2000g</strong> (2 Big Containers): <strong>$35</strong></li>
+                        </ul>
+                    </div>
+                </a>
+                <a href="cucumber-kimchi.html" class="menu-item-link">
+                    <div class="menu-item">
+                        <img src="img/cucumber-kimchi.jpg" alt="A container of freshly made Cucumber Kimchi (오이김치)">
+                        <h3>Cucumber Kimchi / 오이김치</h3>
+                        <p class="emoji-desc">Cool, refreshing, and crisp. A fresh, unfermented treat for any season. 🥒 🧊</p>
+                        <ul class="pricing">
+                            <li><strong>350g</strong> (Small Container): <strong>$15</strong></li>
+                            <li><strong>700g</strong> (Big Container): <strong>$30</strong></li>
+                            <li><strong>1050g</strong> (1 Small + 1 Big): <strong>$40</strong></li>
+                        </ul>
+                    </div>
+                </a>
+                
+                <!-- Coming Soon Placeholder -->
+                <div class="menu-item-link">
+                    <div class="menu-item coming-soon">
+                        <div class="coming-soon-img">
+                            <span>👨‍🍳</span>
+                        </div>
+                        <h3>Coming Soon / 준비 중</h3>
+                        <p class="emoji-desc">Something new is brewing in the kitchen! Help us decide what's next. 🔜</p>
+                        <ul class="pricing">
+                            <li><strong>Status:</strong> In the Kitchen 🥣</li>
+                            <li><strong>Taste:</strong> Loading... ⏳</li>
+                        </ul>
+                        <div class="poll-section">
+                            <p class="poll-question">What should I make next?</p>
+                            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdYAhiaEIc3IKblIM0iXPaJr2BFflTiNcjHhRTpEK6UF97vBg/viewform?usp=publish-editor" target="_blank" class="btn poll-btn">Vote Now! 🗳️</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pairings">
+        <div class="container">
+            <h2>Best Served With...</h2>
+            <p class="section-subtitle">Unlock the full flavor potential with these legendary combos!</p>
+            <div class="pairing-grid">
+                <div class="pairing-card">
+                    <div class="pairing-icon">🍜</div>
+                    <h3>Instant Ramen</h3>
+                    <p>The ultimate late-night duo. The cool crunch cuts through the hot, spicy broth.</p>
+                </div>
+                <div class="pairing-card">
+                    <div class="pairing-icon">🥩</div>
+                    <h3>K-BBQ (Pork Belly)</h3>
+                    <p>Grilled meat wrapped in lettuce with a piece of kimchi? Chef's kiss.</p>
+                </div>
+                <div class="pairing-card">
+                    <div class="pairing-icon">🍳</div>
+                    <h3>Fried Rice</h3>
+                    <p>Don't throw away sour kimchi! Fry it with rice and an egg for a quick meal.</p>
+                </div>
+                <div class="pairing-card">
+                    <div class="pairing-icon">🍠</div>
+                    <h3>Sweet Potato</h3>
+                    <p>A traditional Korean secret. The salty kimchi balances the sweet potato perfectly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="review">
+        <div class="container">
+            <h2>Our Journey So Far (Since 2025)</h2>
+            <div class="review-grid">
+                <div class="stat-box">
+                    <div class="stat-number">227</div>
+                    <div class="stat-label">Unique Customers</div>
+                    <p class="stat-comparison">✈️ That's a full Boeing 757! Welcome to Kimchi Air 👨‍✈️</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">368.7 kg</div>
+                    <div class="stat-label">Of Kimchi Delivered</div>
+                    <p class="stat-comparison">🐻 That's as heavy as a Male Grizzly Bear!</p>
+                </div>
+            </div>
+            <p class="review-summary">We've delivered fresh, authentic kimchi to our amazing and growing community. Below is a map of all the neighborhoods we've reached, thanks to your incredible support!</p>
+            <div class="delivery-map">
+                <img src="img/delivery-area.png" alt="Map showing delivery areas across the GTA">
+            </div>
+        </div>
+    </section>
+
+    <section id="delivery">
+        <div class="container">
+            <h2>Delivery Information</h2>
+            <p>We are proud to offer delivery across the Greater Toronto Area. Our current delivery zones include:</p>
+            <ul class="location-list">
+                <li>Toronto</li>
+                <li>North York</li>
+                <li>Markham</li>
+                <li>Richmond Hill</li>
+                <li>Scarborough</li>
+                <li>Vaughan (Maple)</li>
+                <li>East York</li>
+                <li>Thornhill</li>
+            </ul>
+            <p>Please select your preferred delivery time when placing an order. We will always confirm with you directly to arrange a final time. Pickup options are also available.</p>
+            
+            <div class="pickup-schedule">
+                <h3>Weekly Pickup Availability</h3>
+                <div class="table-responsive">
+                    <table class="pickup-table">
+                        <thead>
+                            <tr>
+                                <th>Day</th>
+                                <th>Time</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Monday</td>
+                                <td>6:00 PM - 10:00 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Tuesday</td>
+                                <td>11:00 AM - 3:00 PM, 8:00 PM - 1:00 AM</td>
+                            </tr>
+                            <tr>
+                                <td>Wednesday</td>
+                                <td>10:00 AM - 9:00 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Thursday</td>
+                                <td>8:00 PM - 10:00 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Friday</td>
+                                <td>10:00 AM - 3:00 PM, 7:00 PM - 10:00 PM</td>
+                            </tr>
+                            <tr class="weekend-row">
+                                <td>Saturday - Sunday</td>
+                                <td>9:00 AM - 9:00 PM</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="pickup-note"><em>*Specific times may vary. We'll coordinate the exact spot!</em></p>
+                
+                <div class="pickup-address">
+                    <p><strong>Pickup Location:</strong></p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=15+Carnation+Road+Markham+ON+L3T7V3" target="_blank" class="address-link">
+                        📍 15 Carnation Road, Markham, ON L3T 7V3
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <h2>What Our Customers Are Saying</h2>
+            <p class="testimonial-summary">
+                Based on <strong>80 reviews</strong> on Facebook Marketplace, we're proud to have a <strong>perfect 5/5 star rating</strong>!
+            </p>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <blockquote>"Incredible kimchi! Wow! 10/10!"</blockquote>
+                    <div class="stars">★★★★★</div>
+                    <p class="notable"><strong>Notable:</strong> Punctuality, Communication, Pricing, Item Description</p>
+                    <cite>— Alexandra</cite>
+                </div>
+                <div class="testimonial-card">
+                    <blockquote>"Good seller."</blockquote>
+                    <div class="stars">★★★★★</div>
+                    <p class="notable"><strong>Notable:</strong> Punctuality, Communication, Pricing, Item Description</p>
+                    <cite>— Andrew</cite>
+                </div>
+                <div class="testimonial-card">
+                    <blockquote>"O MY Gosh guys what I just tried!!! Kimchi simply the best what I ever tried, cucumber kimchi even better!!! Very recommend!!! Will back again! Thank you"</blockquote>
+                    <div class="stars">★★★★★</div>
+                    <p class="notable"><strong>Notable:</strong> Punctuality, Communication, Pricing, Item Description</p>
+                    <cite>— Oleksandr</cite>
+                </div>
+                <div class="testimonial-card">
+                    <blockquote>"It was really really good! Love both kimchi and raddish kimchi"</blockquote>
+                    <div class="stars">★★★★★</div>
+                    <p class="notable"><strong>Notable:</strong> Punctuality, Communication, Pricing, Item Description</p>
+                    <cite>— Alyannah Faith</cite>
+                </div>
+                <div class="testimonial-card">
+                    <blockquote>"The kimchi is delicious and its not too spicy! The seller is also very friendly."</blockquote>
+                    <div class="stars">★★★★★</div>
+                    <p class="notable"><strong>Notable:</strong> Punctuality, Communication, Pricing, Item Description</p>
+                    <cite>— Kairi</cite>
+                </div>
+                <div class="testimonial-card">
+                    <blockquote>"Excellent tasting kimchi! Will definitely try the cucumber and radish soon!!"</blockquote>
+                    <div class="stars">★★★★★</div>
+                    <cite>— May</cite>
+                </div>
+                <div class="testimonial-card">
+                    <blockquote>"Very delicious, responds quick, would highly recommend."</blockquote>
+                    <div class="stars">★★★★★</div>
+                    <p class="notable"><strong>Notable:</strong> Punctuality, Communication, Pricing, Item Description</p>
+                    <cite>— Kevin</cite>
+                </div>
+                <div class="testimonial-card">
+                    <blockquote>"So glad we came across this seller. Kimchi is so fresh, tasty and absolutely delicious. Thank you."</blockquote>
+                    <div class="stars">★★★★★</div>
+                    <p class="notable"><strong>Notable:</strong> Communication, Pricing, Item Description</p>
+                    <cite>— Nino</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Have a question or a special request? We'd love to hear from you!</p>
+            <div class="contact-links">
+                <a href="https://www.instagram.com/hoonys2025/" target="_blank" class="btn">Message on Instagram</a>
+                <a href="https://www.facebook.com/soohoonlee00/" target="_blank" class="btn">Message on Facebook</a>
+                <a href="mailto:soohoonlee5@gmail.com" class="btn">Send an Email</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Hoony's Kimchi. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Dynamic Year
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // Theme Toggle
+            const themeToggle = document.getElementById('theme-toggle');
+            const body = document.body;
+            
+            // Check for saved theme
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                body.classList.add(savedTheme);
+                updateThemeIcon();
+            }
+
+            themeToggle.addEventListener('click', () => {
+                body.classList.toggle('dark-mode');
+                
+                // Save preference
+                if (body.classList.contains('dark-mode')) {
+                    localStorage.setItem('theme', 'dark-mode');
+                } else {
+                    localStorage.removeItem('theme');
+                }
+                updateThemeIcon();
+            });
+            
+            function updateThemeIcon() {
+                 if (body.classList.contains('dark-mode')) {
+                    themeToggle.textContent = '☀️';
+                    themeToggle.setAttribute('aria-label', 'Switch to Light Mode');
+                 } else {
+                    themeToggle.textContent = '🌙';
+                    themeToggle.setAttribute('aria-label', 'Switch to Dark Mode');
+                 }
+            }
+
+            // Mobile Menu
+            const mobileBtn = document.querySelector('.mobile-menu-btn');
+            const nav = document.querySelector('nav');
+            
+            mobileBtn.addEventListener('click', () => {
+                nav.classList.toggle('active');
+                mobileBtn.classList.toggle('active');
+            });
+
+            // Smooth scrolling and close menu on click
+            document.querySelectorAll('nav a').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    // Close menu on mobile after click
+                    if (window.innerWidth <= 768) {
+                        nav.classList.remove('active');
+                        mobileBtn.classList.remove('active');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
